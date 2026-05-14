@@ -1,0 +1,4 @@
+Model,Test RMSE,Test R²,Test MAE,Features
+Linear Regression,1.113,0.738,0.812,4 hand-crafted
+Random Forest,0.833,0.853,0.711,4 hand-crafted
+GNN (GCN),0.8604000210762024,0.8236,0.6413000226020813,raw graph structure
